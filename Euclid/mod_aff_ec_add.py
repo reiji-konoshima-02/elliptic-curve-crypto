@@ -2,7 +2,6 @@
 Algorithm 50 有限体上アファイン座標系の楕円曲線加算mod aﬀ ec add(x1,y1,x2,y2,p)
 """
 
-from fractions import Fraction
 from inv import inv
 
 

@@ -2,7 +2,6 @@
 Algorithm 51 有限体上アファイン座標系の楕円曲線2 倍算mod aﬀ ec dbl(x1,y1,a,p)
 """
 
-from fractions import Fraction
 from inv import inv
 
 
